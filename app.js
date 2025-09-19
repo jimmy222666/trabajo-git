@@ -51,3 +51,33 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     });
 });
+
+// LOGIN y REGISTRO
+document.addEventListener('DOMContentLoaded', () => {
+  const loginLink = document.querySelector('.login-2 a:nth-child(1)');
+  const registerLink = document.querySelector('.login-2 a:nth-child(2)');
+
+  const loginModal = document.getElementById('loginModal');
+  const registerModal = document.getElementById('registerModal');
+
+  const loginClose = document.querySelector('.login-close');
+  const registerClose = document.querySelector('.register-close');
+
+  loginLink.addEventListener('click', (e) => {
+    e.preventDefault();
+    loginModal.style.display = 'flex';
+  });
+
+  registerLink.addEventListener('click', (e) => {
+    e.preventDefault();
+    registerModal.style.display = 'flex';
+  });
+
+  loginClose.addEventListener('click', () => loginModal.style.display = 'none');
+  registerClose.addEventListener('click', () => registerModal.style.display = 'none');
+
+  window.addEventListener('click', (e) => {
+    if (e.target === loginModal) loginModal.style.display = 'none';
+    if (e.target === registerModal) registerModal.style.display = 'none';
+  });
+});
