@@ -296,6 +296,74 @@ figure img {
     border: #6665dd 3px solid;
     color: #6665dd;
 }
+.details-btn, #reserve-btn {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    background: #6665DD;
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+    margin: 10px;
+    transition: background 0.2s;
+}
+.details-btn:hover, #reserve-btn:hover {
+    background: #FFFFFF;
+    border: #6665DD 3px solid;
+    color: #6665DD;
+}
+
+.modal {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 3;
+}
+.modal-content {
+    background: #fff;
+    border-radius: 12px;
+    padding: 36px;
+    width: 600px;
+    height: 500px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+.modal-content img {
+    width: 90%;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    background: #eee;
+}
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    font-size: 2rem;
+    color: #888;
+    cursor: pointer;
+    font-weight: bold;
+}
+#modal-desc {
+    font-size: 1.1rem;
+    color: #222;
+    margin-bottom: 8px;
+    text-align: center;
+}
+#modal-price {
+    font-size: 1.2rem;
+    color: #F76C6F;
+    font-weight: bold;
+    margin-bottom: 16px;
+    text-align: center;
+}
 footer {
   width: 100vw;
   height: auto;
