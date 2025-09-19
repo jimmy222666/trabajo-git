@@ -19,7 +19,7 @@ body {
   background-color: var(--primary-color);
 }
 header {
-  width: 100vw;
+  width: 100%;
   height: 15vh;
   background-color: var(--primary-color);
   display: grid;
@@ -110,7 +110,7 @@ figure img {
   color: #cb393b;
 }
 .section-1 {
-  width: 100vw;
+  width: 100%;
   height: 30vh;
   display: flex;
   background-image: url(Images/evento.jpg);
@@ -412,7 +412,7 @@ figure img {
   color: var(--blue-color);
 }
 footer {
-  width: 100vw;
+  width: 100%;
   height: auto;
   padding: 3rem 8rem;
   margin-top: 20vh;
