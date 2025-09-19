@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --primary-color: #fffbef;
+  --secondary-color: #f76c6f;
+  --font-color: #040f16;
+  --blue-color: #6665dd;
+  --title-font: "Merriweather Sans", sans-serif;
+  --main-font: "Montserrat", sans-serif;
+}
+
+body {
+  background-color: var(--primary-color);
+}
