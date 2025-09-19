@@ -14,34 +14,33 @@ document.addEventListener('DOMContentLoaded', function() {
         reserveModal = document.createElement('div');
         reserveModal.className = 'modal';
         reserveModal.id = 'reserve-modal';
-        reserveModal.innerHTML = `
-            <div class="modal-content reserve-modal-content">
-                <span class="close-btn" id="close-reserve-modal">&times;</span>
-                <img src="${imgSrc}" alt="${imgAlt}" style="width:90%;height:180px;object-fit:cover;border-radius:10px;margin-bottom:16px;background:#eee;">
-                <form id="reserve-form" style="width:100%;max-width:400px;display:flex;flex-direction:column;gap:18px;">
-                    <div style="display:flex;flex-direction:column;align-items:flex-start;">
-                        <label for="nombre" style="font-family: var(--main-font);font-size:1rem;color:#222;margin-bottom:4px;">Nombre</label>
-                        <input type="text" id="nombre" name="nombre" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #ccc;font-family:var(--main-font);">
-                    </div>
-                    <div style="display:flex;flex-direction:column;align-items:flex-start;">
-                        <label for="identificacion" style="font-family: var(--main-font);font-size:1rem;color:#222;margin-bottom:4px;">Identificación</label>
-                        <input type="text" id="identificacion" name="identificacion" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #ccc;font-family:var(--main-font);">
-                    </div>
-                    <div style="display:flex;flex-direction:column;align-items:flex-start;">
-                        <label for="correo" style="font-family: var(--main-font);font-size:1rem;color:#222;margin-bottom:4px;">Correo electrónico</label>
-                        <input type="email" id="correo" name="correo" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #ccc;font-family:var(--main-font);">
-                    </div>
-                    <div style="display:flex;flex-direction:column;align-items:flex-start;">
-                        <label for="invitados" style="font-family: var(--main-font);font-size:1rem;color:#222;margin-bottom:4px;">Cantidad de invitados</label>
-                        <input type="number" id="invitados" name="invitados" min="1" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #ccc;font-family:var(--main-font);">
-                    </div>
-                    <div style="margin-top:10px;">
-                        <button type="submit" style="padding:10px 16px;border:none;border-radius:6px;background:#6665DD;color:#fff;font-weight:500;cursor:pointer;font-family:var(--title-font);font-size:1rem;">Enviar reserva</button>
-                    </div>
-                </form>
-                <div id="reserve-price" style="font-size:1.2rem;color:#F76C6F;font-weight:bold;margin-top:10px;text-align:center;font-family:var(--main-font);">${price}</div>
-            </div>
-        `;
+            reserveModal.innerHTML = `
+                <div class="modal-content reserve-modal-content">
+                    <span class="close-btn" id="close-reserve-modal">&times;</span>
+                    <form id="reserve-form" style="width:100%;max-width:400px;display:flex;flex-direction:column;gap:18px;">
+                        <div style="display:flex;flex-direction:column;align-items:flex-start;">
+                            <label for="nombre" style="font-family: var(--main-font);font-size:1rem;color:#222;margin-bottom:4px;">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #ccc;font-family:var(--main-font);">
+                        </div>
+                        <div style="display:flex;flex-direction:column;align-items:flex-start;">
+                            <label for="identificacion" style="font-family: var(--main-font);font-size:1rem;color:#222;margin-bottom:4px;">Identificación</label>
+                            <input type="text" id="identificacion" name="identificacion" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #ccc;font-family:var(--main-font);">
+                        </div>
+                        <div style="display:flex;flex-direction:column;align-items:flex-start;">
+                            <label for="correo" style="font-family: var(--main-font);font-size:1rem;color:#222;margin-bottom:4px;">Correo electrónico</label>
+                            <input type="email" id="correo" name="correo" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #ccc;font-family:var(--main-font);">
+                        </div>
+                        <div style="display:flex;flex-direction:column;align-items:flex-start;">
+                            <label for="invitados" style="font-family: var(--main-font);font-size:1rem;color:#222;margin-bottom:4px;">Cantidad de invitados</label>
+                            <input type="number" id="invitados" name="invitados" min="1" required style="width:100%;padding:8px;border-radius:6px;border:1px solid #ccc;font-family:var(--main-font);">
+                        </div>
+                        <div style="margin-top:10px;">
+                            <button type="submit" style="padding:10px 16px;border:none;border-radius:6px;background:#6665DD;color:#fff;font-weight:500;cursor:pointer;font-family:var(--title-font);font-size:1rem;">Enviar reserva</button>
+                        </div>
+                    </form>
+                    <div id="reserve-price" style="font-size:1.2rem;color:#F76C6F;font-weight:bold;margin-top:10px;text-align:center;font-family:var(--main-font);">${price}</div>
+                </div>
+            `;
         document.body.appendChild(reserveModal);
         // Cerrar modal
         reserveModal.querySelector('#close-reserve-modal').onclick = function() {
@@ -92,7 +91,7 @@ document.addEventListener('DOMContentLoaded', function() {
             modal.style.display = 'flex';
         });
     });
-    // Botones de reservar evento
+   // Botones de reservar evento
     document.querySelectorAll('#reserve-btn').forEach((btn, idx) => {
         btn.addEventListener('click', function(e) {
             e.stopPropagation();
