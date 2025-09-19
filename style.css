@@ -18,3 +18,94 @@
 body {
   background-color: var(--primary-color);
 }
+header {
+  width: 100vw;
+  height: 15vh;
+  background-color: var(--primary-color);
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+  padding: 0 8rem;
+  border-bottom: #040f161e 2px solid;
+}
+figure {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+figure img {
+  width: 230px;
+  height: 140px;
+  object-fit: cover;
+}
+.navegation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.navegation ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.3rem;
+}
+.navegation ul li {
+  list-style: none;
+}
+.navegation ul li a {
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-family: var(--title-font);
+  color: var(--font-color);
+  font-weight: 800;
+  padding: 10px 0;
+  display: inline-block;
+  position: relative;
+}
+
+.navegation ul li a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 4px;
+  background-color: var(--secondary-color);
+  transition: width 0.3s ease;
+}
+
+.navegation ul li a:hover::after {
+  width: 100%;
+}
+.login {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  padding: 1rem;
+}
+.login-1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+.login-1 h4 {
+  font-family: var(--title-font);
+  color: var(--font-color);
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+.login-2 {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1rem;
+}
+.login-2 a {
+  text-decoration: none;
+  font-size: 0.8rem;
+  color: #f76c6f;
+  font-family: var(--title-font);
+  font-weight: 500;
+}
+.login-2 a:hover {
+  color: #cb393b;
+}
