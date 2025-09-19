@@ -278,3 +278,40 @@ figure img {
   text-align: center;
    font-family: var(--main-font);
 }
+
+.btn-card {
+  background-color: #6665dd;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+  margin: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-family: var(--title-font);
+}
+.btn-card:hover{
+    background-color: transparent;
+    border: #6665dd 3px solid;
+    color: #6665dd;
+}
+footer {
+  width: 100vw;
+  height: auto;
+  padding: 3rem 8rem;
+  margin-top: 20vh;
+  background-color: var(--secondary-color);
+  position: static;
+  overflow-x: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;;
+}
+footer h3{
+    font-size: 1rem;
+    font-family: var(--title-font);
+    color: var(--primary-color);
+    font-weight: 400;
+
+}
