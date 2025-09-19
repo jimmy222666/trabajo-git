@@ -218,6 +218,7 @@ figure img {
   width: 100%;
   height: auto;
   margin-top: 5vh;
+  font-family: var(--main-font);
 }
 .rows {
     display: flex;
@@ -318,13 +319,19 @@ figure img {
     background: #fff;
     border-radius: 12px;
     padding: 36px;
-    width: 600px;
-    height: 500px;
+    width: 1000px;
+    height: 510px;
     box-shadow: 0 4px 24px rgba(0,0,0,0.18);
     display: flex;
     flex-direction: column;
     align-items: center;
     position: relative;
+    font-family: var(--main-font);
+}
+.modal-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 2rem;
 }
 .modal-content img {
     width: 90%;
@@ -343,18 +350,34 @@ figure img {
     cursor: pointer;
     font-weight: bold;
 }
+.modal-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  background-color: #e7e7e7;
+  border-radius: 30px;
+  padding: 0.8rem;
+}
 #modal-desc {
-    font-size: 1.1rem;
+    font-size: 1rem;
     color: #222;
     margin-bottom: 8px;
-    text-align: center;
 }
 #modal-price {
-    font-size: 1.2rem;
+    font-size: 1.4rem;
     color: #F76C6F;
     font-weight: bold;
     margin-bottom: 16px;
-    text-align: center;
+}
+.modal-content a {
+  text-decoration: none;
+  color: #F76C6F;
+  padding-left: 0.5rem;
+}
+.modal-content a:hover {
+  color: #cb393b;
 }
 .modal-content form {
   width: 100%;
